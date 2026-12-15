@@ -1,5 +1,7 @@
 # GEN-Z men's boutique site (Vite + React 19 + TypeScript + GSAP)
 
+**Live site:** [gen-z-clothing.vercel.app](https://gen-z-clothing.vercel.app)
+
 Phone-first redesign (v5). Home `/` and four rooms: `/clothing`, `/footwear`, `/accessories`, `/perfumes`.
 
 ## Commands
