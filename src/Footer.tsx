@@ -6,6 +6,7 @@ import { Link } from './router'
 import { buildWaLink } from './wa.js'
 import { Photo, photosFor } from './Photo'
 import Seal from './Seal'
+import SyteCredit from './SyteCredit'
 import Wiggle from './Wiggle'
 import { gsap, toTop, useFit, useMotion } from './motion'
 
@@ -63,7 +64,7 @@ export default function Footer() {
       <div className="fback-row">
         <button type="button" className="fback" aria-label="Back to top" title="Back to top" onClick={() => toTop(false)}><span aria-hidden="true">↑</span></button>
       </div>
-      <div className="fbot"><span className="fmk"><img src="/logo-sm.webp" width="38" height="32" alt="" loading="lazy" /></span><p>© GEN-Z men's boutique · Kondhwa, Pune</p></div>
+      <div className="fbot"><span className="fmk"><img src="/logo-sm.webp" width="38" height="32" alt="" loading="lazy" /></span><p>© GEN-Z men's boutique · Kondhwa, Pune</p><SyteCredit site="genz" /></div>
     </footer>
   )
 }
